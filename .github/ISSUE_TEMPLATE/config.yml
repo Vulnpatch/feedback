@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.vulnpatch.dev
+    about: Read the Vulnpatch documentation
+  - name: API Reference
+    url: https://api.vulnpatch.dev
+    about: View the API documentation
